@@ -1,6 +1,7 @@
 # Windows:
+Download "Mr Shotgun 0.2.1 for Windows" from the game's [itch.io](https://juice.itch.io/mrshotgun) page, and extract it to a convenient location.
 
-Coming soon!
+Go into the extracted folder and run "_mr_shotgun.exe_"!
 
 # Ubuntu:
 
